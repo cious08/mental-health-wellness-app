@@ -1,38 +1,16 @@
-# mental-health-wellness-app
+# Mental Health & Wellness Companion
 
-This template should help get you started developing with Vue 3 in Vite.
+## Team Members
+- Member One – Project Lead  
+- Member Two – Developer  
 
-## Recommended IDE Setup
+## Project Summary
+The Mental Health & Wellness Companion is a web-based application developed using Vue 3, Vite, and Vue Router. It is designed to help users maintain emotional balance and personal well-being through accessible digital tools. The platform provides guided breathing exercises, curated wellness tips, and an AI-driven support interface. The project emphasizes simplicity, user-centered design, and a consistent purple-themed aesthetic.
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+## Application Pages
+- **Home**: Introduction and overview of the platform  
+- **Breathing**: Guided exercises to promote relaxation and mindfulness  
+- **Wellness**: Practical tips and strategies for everyday wellness  
+- **AI Support**: Interactive AI assistant offering supportive communication  
 
-## Recommended Browser Setup
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
-
-## Customize configuration
-
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
-
-```sh
-npm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
-npm run dev
-```
-
-### Compile and Minify for Production
-
-```sh
-npm run build
-```
