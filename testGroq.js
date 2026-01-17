@@ -1,7 +1,7 @@
 // testGroq.js
-const API_KEY = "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"
+import 'dotenv/config'   // or require('dotenv').config() if using CommonJS
 
-
+const API_KEY = process.env.GROQ_API_KEY
 
 async function runTest() {
   try {

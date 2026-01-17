@@ -7,30 +7,44 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-node_modules
+# Dependency directories
+node_modules/
+
+# OS files
 .DS_Store
-dist
-dist-ssr
-coverage
+
+# Build output
+dist/
+dist-ssr/
+coverage/
 *.local
 
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
-.idea
+.idea/
 *.suo
 *.ntvs*
 *.njsproj
 *.sln
 *.sw?
 
+# TypeScript build info
 *.tsbuildinfo
 
+# ESLint cache
 .eslintcache
 
-# Cypress
+# Cypress test output
 /cypress/videos/
 /cypress/screenshots/
 
-# Vitest
+# Vitest screenshots
 __screenshots__/
+
+# Environment variables (keep secrets safe!)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
